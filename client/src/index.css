@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Space Grotesk',sans-serif;
+  background:#05010f;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* CYBERPUNK BACKGROUND */
+
+.cyber-bg{
+
+  background:
+  radial-gradient(circle at top left,#ff2ea620 0%,transparent 30%),
+  radial-gradient(circle at bottom right,#4cc9f020 0%,transparent 30%),
+  radial-gradient(circle at center,#9d4edd10 0%,transparent 40%),
+  #05010f;
+}
+
+/* GLASS EFFECT */
+
+.glass-card{
+
+  background:rgba(255,255,255,0.03);
+
+  backdrop-filter:blur(22px);
+
+  border:1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+  0 0 40px rgba(255,46,166,0.06);
+
+  transition:
+  transform 0.35s ease,
+  box-shadow 0.35s ease,
+  border 0.35s ease;
+}
+
+/* PREMIUM HOVER */
+
+.glass-card:hover{
+
+  transform:translateY(-4px);
+
+  border:1px solid rgba(76,201,240,0.18);
+
+  box-shadow:
+  0 0 55px rgba(76,201,240,0.12);
+}
+
+/* NEON BUTTON */
+
+.neon-btn{
+
+  background:
+  linear-gradient(
+    135deg,
+    #ff2ea6,
+    #9d4edd,
+    #4cc9f0
+  );
+
+  transition:
+  all 0.35s ease;
+
+  box-shadow:
+  0 0 30px rgba(255,46,166,0.15);
+}
+
+.neon-btn:hover{
+
+  transform:
+  translateY(-3px)
+  scale(1.02);
+
+  box-shadow:
+  0 0 50px rgba(255,46,166,0.32);
+}
+
+/* NEON TEXT */
+
+.neon-text{
+
+  background:
+  linear-gradient(
+    to right,
+    #ff2ea6,
+    #9d4edd,
+    #4cc9f0
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* CUSTOM SCROLLBAR */
+
+::-webkit-scrollbar{
+  width:6px;
+}
+
+::-webkit-scrollbar-track{
+  background:#05010f;
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:
+  linear-gradient(
+    to bottom,
+    #ff2ea6,
+    #4cc9f0
+  );
+
+  border-radius:20px;
+}
+
+/* INPUTS */
+
+input,
+textarea,
+select{
+
+  transition:
+  border 0.3s ease,
+  box-shadow 0.3s ease,
+  background 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+  box-shadow:
+  0 0 30px rgba(76,201,240,0.08);
+}
+
+/* SMOOTH ANIMATIONS */
+
+button,
+a{
+  transition:all 0.3s ease;
+}

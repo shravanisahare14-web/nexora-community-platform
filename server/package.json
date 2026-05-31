@@ -1,0 +1,33 @@
+{
+  "name": "nexora-server",
+  "version": "1.0.0",
+  "description": "Nexora Full Stack Community Platform Backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nexora",
+    "community-platform",
+    "socketio",
+    "mongodb",
+    "express",
+    "realtime-chat"
+  ],
+  "author": "Shravani Sahare",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
