@@ -120,7 +120,7 @@ server/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nexora-community-platform.git
+git clone https://github.com/shravanisahare14-web/nexora-community-platform.git
 cd nexora-community-platform
 ```
 
